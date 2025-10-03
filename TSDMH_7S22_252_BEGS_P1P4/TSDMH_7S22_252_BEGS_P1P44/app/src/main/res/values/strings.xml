@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TSDMH_7S22_252_CINM_P1P4</string>
+
+    <string name="text">SALUDAR</string>
+    <string name="tex1">INGRESA TU NOMBRE </string>
+    <string name="tex2">AQUI TU NOMBRE</string>
+    <string name="btn">SALUDAR!!!</string>
+
+</resources>
